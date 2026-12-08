@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Infos résidents du Syndicat des copropriétaires de L'Ambiance Rive-Sud, 1470 et 1500 rue Palerme, Brossard.">
 <meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#102d49">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ambiance RS">
 <title>L'Ambiance Rive-Sud — Infos résidents</title>
 </head>
 <body>
@@ -114,6 +120,19 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
 .mid .m3{margin:6px 0 0;font-size:clamp(11px,1.15vw,14px);letter-spacing:.08em;text-transform:uppercase;color:#e8c780;font-weight:700}
 .herobar{background:#102d49;border-top:1px solid #23466a;padding:12px max(5vw,16px)}.hb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.herobar .hero-link{margin:0}
 @media(max-width:600px){.mid h1{font-size:22px;white-space:nowrap}.pano{grid-template-columns:minmax(0,.55fr) minmax(0,2fr) minmax(0,.55fr);height:230px}.mid{border-width:3px;padding:8px}.side span{bottom:8px;padding:2px 6px}.side.l span{left:4px}.side.r span{right:4px}}
+.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.op{background:#fff;border:1px solid #dce4e9;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.op img{width:100%;height:100%;min-height:220px;object-fit:cover}.opb{padding:16px 18px}.opb h3{margin:0 0 8px}.opb p:not(.badge){margin:8px 0 0;color:#41546b;font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:8px}.st{background:#f0f4f7;border-radius:10px;padding:8px 12px;min-width:0}.st b{display:block;font-size:22px;color:#102d49;line-height:1.1;white-space:nowrap}.st span{font-size:12px;color:#41546b}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}.mini figure{margin:0;background:#fff;border:1px solid #dce4e9;border-radius:10px;overflow:hidden}.mini img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.mini figcaption{font-size:13px;padding:6px 8px;color:#41546b}
+.nl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.nl a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;border:1px solid #dce4e9;border-radius:14px;padding:12px;text-decoration:none;color:#17283e;background:#fff}.nl a:hover{border-color:#174d70}.nl img{width:120px;border-radius:6px;border:1px solid #dce4e9}.nl small{color:#b8913e;font-weight:800}.nl b{display:block;font-size:20px;color:#102d49}.nl .d{display:block;font-size:14px;color:#41546b;margin-top:4px}.nl .go{display:inline-block;margin-top:8px;font-weight:700;color:#174d70}
+@media(max-width:760px){.ops{grid-template-columns:1fr}.op{grid-template-columns:1fr}.op img{height:200px;min-height:0}}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}.sv{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;background:#fff;border:1px solid #dce4e9;border-radius:12px;padding:14px;text-decoration:none;color:#17283e}.sv:hover{border-color:#174d70}.sv .q{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:#102d49;color:#e8c780;display:grid;place-items:center;font-weight:900;font-size:22px}.sv b{font-size:17px}.sv .d{font-size:14px;color:#41546b}
+.searchband{background:#fff;border-bottom:1px solid #dce4e9;padding-block:18px}.sl{display:block;font-weight:800;color:#102d49;margin-bottom:6px}.sbox{position:relative}.sbox input{width:100%;font-size:17px;padding:14px 44px 14px 16px;border:2px solid #102d49;border-radius:12px;background:#fff;color:#17283e}.sbox button{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:18px;color:#41546b;min-width:36px;min-height:36px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button{border:1px solid #c9d6e0;background:#f3f6f8;color:#174d70;border-radius:999px;padding:6px 12px;font:600 14px system-ui,sans-serif;cursor:pointer}
+.qres{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;max-height:60vh;overflow:auto}.qres li a{display:block;border:1px solid #dce4e9;border-radius:10px;padding:10px 12px;text-decoration:none;color:#17283e;background:#fff}.qres li a:hover{border-color:#174d70}.qres small{display:block;color:#b8913e;font-weight:800;font-size:12px;text-transform:uppercase}.qres mark{background:#f7e3a6;color:inherit;padding:0 2px}.qres .none{color:#41546b;padding:8px 2px}
+.flash{animation:fl 2.2s ease}@keyframes fl{0%,40%{box-shadow:0 0 0 4px #e8c780;background:#fff8e3}100%{box-shadow:none}}
+.inst{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;border:2px dashed #c9d6e0;border-radius:14px;padding:16px}.inst img{border-radius:16px}.inst h3{margin:0}
+.opi{background:#102d49;color:#e8c780;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:220px;padding:16px;text-align:center}.opi b{font-size:clamp(40px,6vw,64px);line-height:1}.opi span{color:#fff;font-size:14px;margin-top:6px}
+@media(max-width:760px){.opi{min-height:140px}}
 </style>
 
 <div id="app" lang-x="fr"><a class="skip" href="#contenu"><span class="fr">Aller au contenu</span><span class="en">Skip to content</span></a>
@@ -137,6 +156,13 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
   <a class="hero-link" href="#travaux"><span class="fr">Voir les travaux</span><span class="en">See building updates</span> <span aria-hidden="true">↓</span></a>
  </div></div>
 </header>
+<section class="band searchband" id="recherche" aria-label="Recherche"><div class="wrap">
+ <label for="q" class="sl"><span class="fr">Que cherchez-vous ?</span><span class="en">What are you looking for?</span></label>
+ <div class="sbox"><input id="q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Ex. : déménagement, fuite, registre, balcon, animaux…"><button id="qclear" type="button" aria-label="Effacer">✕</button></div>
+ <div class="chips"><button data-q="déménagement">déménagement</button><button data-q="fuite">fuite d'eau</button><button data-q="registre">registre</button><button data-q="balcon">balcon</button><button data-q="animaux">animaux</button><button data-q="1065">loi : location</button></div>
+ <ol id="qres" class="qres" hidden></ol>
+</div></section>
+
 <section class="band board" aria-labelledby="rapide"><div class="wrap">
  <p class="eyebrow"><span class="fr">Les démarches les plus courantes</span><span class="en">Most common requests</span></p>
  <h2 id="rapide"><span class="fr">Qu’est-ce qu’on peut faire pour vous ?</span><span class="en">How can we help?</span></h2>
@@ -148,9 +174,11 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
  </div>
 </div></section>
 <nav class="band" style="padding-block:18px"><div class="wrap nav">
- <a href="#travaux"><span class="fr">Travaux et suivis</span><span class="en">Building updates</span></a>
+ <a href="#travaux"><span class="fr">Opérations</span><span class="en">Operations</span></a>
+ <a href="#infolettres"><span class="fr">Infolettres</span><span class="en">Newsletters</span></a>
  <a href="#reglements"><span class="fr">Règlements</span><span class="en">Rules</span></a>
  <a href="#procedures"><span class="fr">Procédures</span><span class="en">Procedures</span></a>
+ <a href="#services"><span class="fr">Professionnels</span><span class="en">Professionals</span></a>
  <a href="#conseils"><span class="fr">Bons réflexes</span><span class="en">Good habits</span></a>
  <a href="#inspection"><span class="fr">Inspection annuelle</span><span class="en">Annual inspection</span></a>
  <a href="#lois"><span class="fr">Ce que dit la loi</span><span class="en">What the law says</span></a>
@@ -159,29 +187,40 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
 </div></nav>
 
 <section id="travaux" class="band travaux" aria-labelledby="titre-travaux"><div class="wrap">
-  <p class="eyebrow"><span class="fr">Le suivi des deux immeubles</span><span class="en">Updates for both buildings</span></p>
-  <h2 id="titre-travaux"><span class="fr">Travaux et suivis</span><span class="en">Building updates</span></h2>
-  <p class="workintro"><span class="fr">Ce qui a été fait et ce qui reste à préparer, au 7 décembre 2026.</span><span class="en">What’s been done and what’s being planned, as of December 7, 2026.</span></p>
-  <div class="workgrid">
-    <article class="card"><p class="badge done"><span class="fr">Réalisé · 2026</span><span class="en">Completed · 2026</span></p>
-      <h3><span class="fr">Inspections bénévoles</span><span class="en">Volunteer inspections</span></h3>
-      <p><span class="fr">Merci aux bénévoles qui ont réalisé des visites en 2026. Les constats individuels restent confidentiels.</span><span class="en">Thank you to the volunteers who carried out inspections in 2026. Individual findings remain confidential.</span></p></article>
-    <article class="card"><p class="badge done"><span class="fr">Réalisé · novembre 2026</span><span class="en">Completed · November 2026</span></p>
-      <h3><span class="fr">Avertisseurs de fumée</span><span class="en">Smoke alarms</span></h3>
-      <p><span class="fr">80 avertisseurs posés par Arturo en novembre. 102 unités sur 130 conformes au 1er décembre. Les autres unités doivent envoyer une photo de leur appareil installé.</span><span class="en">80 smoke alarms installed by Arturo in November. 102 of 130 units compliant as of December 1. The remaining units must send a photo of their installed alarm.</span></p></article>
-    <article class="card"><p class="badge done"><span class="fr">Interventions confirmées</span><span class="en">Confirmed work</span></p>
-      <h3><span class="fr">Détecteurs de fuite AKWA</span><span class="en">AKWA water leak detectors</span></h3>
-      <p><span class="fr">La tournée de novembre a permis de documenter l’ajout de quatre sondes dans deux unités. Le bilan complet des interventions reste à confirmer.</span><span class="en">The November service records confirm four sensors were added across two units. A full account of the visits is still pending.</span></p></article>
-    <article class="card"><p class="badge plan"><span class="fr">À budgéter · 2027</span><span class="en">Budget planning · 2027</span></p>
-      <h3><span class="fr">Inspections annuelles</span><span class="en">Annual inspections</span></h3>
-      <p><span class="fr">Le conseil devra prévoir une enveloppe pour les prochaines inspections. Le montant et le calendrier restent à déterminer.</span><span class="en">The Board will need to budget for the next inspections. The amount and schedule are still to be determined.</span></p></article>
+  <p class="eyebrow"><span class="fr">Opérations</span><span class="en">Operations</span></p>
+  <h2 id="titre-travaux"><span class="fr">Le travail fait à l'interne</span><span class="en">Work done in-house</span></h2>
+  <p class="workintro"><span class="fr">Depuis l'été 2026, le conseil et le gardien règlent eux-mêmes ce qui peut l'être, négocient des prix de groupe et coordonnent chaque unité. Voici ce que ça a permis, au 8 décembre 2026.</span><span class="en">Since summer 2026, the Board and the caretaker handle what they can themselves, negotiate group prices and coordinate every unit. Here is what it achieved, as of December 8, 2026.</span></p>
+  <div class="ops">
+  <article class="op"><img src="assets/ops/avert.jpg" alt="" loading="lazy"><div class="opb"><p class="badge done"><span class="fr">Réalisé · novembre 2026</span><span class="en">Completed · November 2026</span></p><h3><span class="fr">Avertisseurs de fumée : achat groupé</span><span class="en">Smoke alarms: group purchase</span></h3><div class="stats"><div class="st"><b>43,47 $</b><span class="fr">par unité, posé</span><span class="en">per unit, installed</span></div><div class="st"><b>≈ 66 $</b><span class="fr">prix de l'entreprise</span><span class="en">contractor price</span></div><div class="st"><b>≈ 1 800 $</b><span class="fr">économisés sur 80 unités</span><span class="en">saved on 80 units</span></div></div><p><span class="fr">Le président a commandé 80 avertisseurs chez Herbert Williams et Arturo les a posés du 2 au 5 novembre. Chaque unité a payé 43,47 $ (appareil 31,97 $ + pose 11,50 $), au lieu d'environ 66 $ selon les soumissions d'Alerte 2000 (3 965 $ pour 60 unités au 1470, 3 732 $ pour 57 au 1500). Le syndicat a aussi coordonné les photos de preuve et le suivi avec Alerte 2000, unité par unité.</span><span class="en">The president ordered 80 alarms from Herbert Williams and Arturo installed them November 2–5. Each unit paid $43.47 (device $31.97 + installation $11.50), instead of about $66 under Alerte 2000's quotes ($3,965 for 60 units at 1470, $3,732 for 57 at 1500). The Syndicate also coordinated proof photos and follow-up with Alerte 2000, unit by unit.</span></p></div></article>
+  <article class="op"><img src="assets/ops/souris1.jpg" alt="" loading="lazy"><div class="opb"><p class="badge done"><span class="fr">Réalisé · automne 2026</span><span class="en">Completed · fall 2026</span></p><h3><span class="fr">Souris : traitement à l'interne</span><span class="en">Mice: treated in-house</span></h3><div class="stats"><div class="st"><b>25 000 $+</b><span class="fr">soumission évitée</span><span class="en">quote avoided</span></div><div class="st"><b>0</b><span class="fr">plainte depuis</span><span class="en">complaints since</span></div></div><p><span class="fr">Une soumission d'exterminateur dépassait 25 000 $, pour les appartements seulement. Le conseil a acheté lui-même les boîtes d'appât et le poison, bouché les points d'entrée et traité l'immeuble bénévolement avec Arturo. Depuis, plus aucune plainte de rongeurs n'a été reçue.</span><span class="en">An exterminator's quote exceeded $25,000, for the apartments only. The Board bought the bait stations and poison itself, sealed entry points and treated the building as volunteers with Arturo. Since then, no rodent complaints have been received.</span></p></div></article>
+  <article class="op"><div class="opi"><b>130</b><span class="fr">unités inspectées</span><span class="en">units inspected</span></div><div class="opb"><p class="badge done"><span class="fr">Réalisé · 2026</span><span class="en">Completed · 2026</span></p><h3><span class="fr">Inspection des 130 unités</span><span class="en">Inspection of all 130 units</span></h3><div class="stats"><div class="st"><b>130</b><span class="fr">unités visitées</span><span class="en">units visited</span></div><div class="st"><b>15–20 min</b><span class="fr">par unité</span><span class="en">per unit</span></div></div><p><span class="fr">Chaque unité a été visitée (15 à 20 minutes chacune) par Arturo et des bénévoles : avertisseurs, détecteurs de fuite, trous, salubrité, fenêtres. Chaque copropriétaire a reçu un avis individuel avec ses points à corriger, puis un suivi jusqu'à la preuve. Les constats restent confidentiels.</span><span class="en">Every unit was visited (15 to 20 minutes each) by Arturo and volunteers: smoke alarms, leak detectors, holes, cleanliness, windows. Each co-owner received an individual notice with items to fix, then follow-up until proof. Findings remain confidential.</span></p></div></article>
+  <article class="op"><div class="opi"><b style="font-size:clamp(34px,4vw,48px);white-space:nowrap">AKWA</b><span class="fr">détecteurs de fuite d'eau</span><span class="en">water leak detectors</span></div><div class="opb"><p class="badge done"><span class="fr">Réalisé · novembre 2026</span><span class="en">Completed · November 2026</span></p><h3><span class="fr">Détecteurs de fuite AKWA : visite groupée</span><span class="en">AKWA leak detectors: group visit</span></h3><div class="stats"><div class="st"><b>90 $</b><span class="fr">au lieu de 160 $</span><span class="en">instead of $160</span></div></div><p><span class="fr">Le syndicat a négocié avec AKWA Technologies une visite groupée les 25 et 26 novembre, à 90 $ par unité au lieu de 160 $ pour une visite individuelle, avec une formation de groupe gratuite. Le syndicat paie la facture et la refacture à chaque unité au coût réel.</span><span class="en">The Syndicate negotiated a group visit with AKWA Technologies on November 25 and 26, at $90 per unit instead of $160 for an individual visit, with free group training. The Syndicate pays the invoice and re-bills each unit at cost.</span></p></div></article>
   </div>
-  <h3 style="margin:26px 0 4px"><span class="fr">Avant / après</span><span class="en">Before / after</span></h3>
-  <p class="workintro" style="margin-bottom:14px"><span class="fr">Travaux réalisés à l'interne dans les parties communes, en novembre 2026.</span><span class="en">Work done in-house in the common areas, November 2026.</span></p>
+  <h3 style="margin:30px 0 4px"><span class="fr">Réparations et entretien, en photos</span><span class="en">Repairs and maintenance, in photos</span></h3>
+  <p class="workintro" style="margin-bottom:14px"><span class="fr">Faits à l'interne, sans frais d'entrepreneur pour la plupart.</span><span class="en">Done in-house, mostly without contractor fees.</span></p>
   <div class="gal">
-   <figure class="ba"><div class="ba2"><div><img src="assets/asph_av.jpg" alt="Avant" loading="lazy"><span>Avant · Before</span></div><div><img src="assets/asph_ap.jpg" alt="Après" loading="lazy"><span>Après · After</span></div></div><figcaption><b><span class="fr">Stationnement : nids-de-poule rebouchés</span><span class="en">Parking lot: potholes filled</span></b><br><span class="fr">23 novembre 2026</span><span class="en">November 23, 2026</span></figcaption></figure>
+   <figure class="ba"><div class="ba2"><div><img src="assets/asph_av.jpg" alt="Avant" loading="lazy"><span>Avant · Before</span></div><div><img src="assets/asph_ap.jpg" alt="Après" loading="lazy"><span>Après · After</span></div></div><figcaption><b><span class="fr">Nids-de-poule rebouchés (6 sacs, 90,75 $)</span><span class="en">Potholes filled (6 bags, $90.75)</span></b><br><span class="fr">23 novembre 2026</span><span class="en">November 23, 2026</span></figcaption></figure>
    <figure class="ba"><div class="ba2"><div><img src="assets/esc_av.jpg" alt="Avant" loading="lazy"><span>Avant · Before</span></div><div><img src="assets/esc_ap.jpg" alt="Après" loading="lazy"><span>Après · After</span></div></div><figcaption><b><span class="fr">Escalier extérieur du sous-sol nettoyé</span><span class="en">Outdoor basement stairs cleaned</span></b><br><span class="fr">23 novembre 2026</span><span class="en">November 23, 2026</span></figcaption></figure>
    <figure class="ba"><div class="ba2"><div><img src="assets/cf_av.jpg" alt="Avant" loading="lazy"><span>Avant · Before</span></div><div><img src="assets/cf_ap.jpg" alt="Après" loading="lazy"><span>Après · After</span></div></div><figcaption><b><span class="fr">Portes coupe-feu : pentures à fermeture automatique</span><span class="en">Fire doors: self-closing hinges</span></b><br><span class="fr">26 novembre 2026</span><span class="en">November 26, 2026</span></figcaption></figure>
+  </div>
+  <div class="mini">
+   <figure><img src="assets/ops/souris2.jpg" alt="" loading="lazy"><figcaption><span class="fr">Boîtes d'appât posées</span><span class="en">Bait stations installed</span></figcaption></figure>
+   <figure><img src="assets/ops/gypse.jpg" alt="" loading="lazy"><figcaption><span class="fr">Gypse réparé, corridors (16 nov.)</span><span class="en">Drywall repaired, hallways (Nov. 16)</span></figcaption></figure>
+   <figure><img src="assets/ops/porte.jpg" alt="" loading="lazy"><figcaption><span class="fr">Porte et serrure réparées (12 nov.)</span><span class="en">Door and lock repaired (Nov. 12)</span></figcaption></figure>
+   <figure><img src="assets/ops/chute.jpg" alt="" loading="lazy"><figcaption><span class="fr">Salles de chute nettoyées (17 nov.)</span><span class="en">Garbage chute rooms cleaned (Nov. 17)</span></figcaption></figure>
+   <figure><img src="assets/ops/panneau.jpg" alt="" loading="lazy"><figcaption><span class="fr">Panneau de contrôle</span><span class="en">Control panel</span></figcaption></figure>
+   <figure><img src="assets/ops/elagage.jpg" alt="" loading="lazy"><figcaption><span class="fr">Élagage des arbres (30 sept.)</span><span class="en">Tree trimming (Sept. 30)</span></figcaption></figure>
+   <figure><img src="assets/ops/conteneurs.jpg" alt="" loading="lazy"><figcaption><span class="fr">Nouveaux conteneurs (15 oct.)</span><span class="en">New containers (Oct. 15)</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="infolettres" class="band" aria-labelledby="titre-infos"><div class="wrap">
+  <p class="eyebrow"><span class="fr">Chaque mois</span><span class="en">Every month</span></p>
+  <h2 id="titre-infos"><span class="fr">Infolettres</span><span class="en">Newsletters</span></h2>
+  <p class="workintro"><span class="fr">Chaque infolettre envoyée par courriel est ajoutée ici, pour la relire quand vous voulez.</span><span class="en">Each newsletter sent by email is added here, so you can read it again anytime.</span></p>
+  <div class="nl">
+   <a href="docs/Infolettre_no2_Decembre_2026.pdf" target="_blank" rel="noopener"><img src="assets/ops/cover_n2.jpg" alt="" loading="lazy"><div><small><span class="fr">N° 2</span><span class="en">No. 2</span></small><b><span class="fr">Décembre 2026</span><span class="en">December 2026</span></b><span class="d"><span class="fr">Bilan de novembre, avertisseurs, AKWA, travaux, assemblée du 2 décembre</span><span class="en">November recap, smoke alarms, AKWA, work, December 2 meeting</span></span><span class="go">PDF ↗</span></div></a>
+   <a href="docs/Infolettre_no1_Novembre_2026.pdf" target="_blank" rel="noopener"><img src="assets/ops/cover_n1.jpg" alt="" loading="lazy"><div><small><span class="fr">N° 1</span><span class="en">No. 1</span></small><b><span class="fr">Novembre 2026</span><span class="en">November 2026</span></b><span class="d"><span class="fr">Souris, élagage, conteneurs, comptable, suivi avec Arturo</span><span class="en">Mice, tree trimming, containers, accountant, follow-up with Arturo</span></span><span class="go">PDF ↗</span></div></a>
   </div>
 </div></section>
 
@@ -204,8 +243,8 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
    <ol class="steps en"><li>Notify the Board before any work, and for any plumbing or electrical repair.</li><li>Allowed hours: Monday to Friday 8 AM to 6 PM, Saturday 9 AM to 1 PM. No work on Sundays.</li><li>Plumbing work must be done by a contractor licensed by the Régie du bâtiment (RBQ).</li></ol>
   </div>
   <div class="card" id="incident"><h3><span class="fr">Dégât d'eau ou fuite</span><span class="en">Water damage or leak</span></h3>
-   <ol class="steps fr"><li>Fermez la valve d'eau de votre unité si vous le pouvez.</li><li>Appelez le gardien au 514-952-1796 (urgence 24 h / 7 j).</li><li>Prévenez vos voisins du dessous.</li><li>Écrivez au syndicat avec des photos, puis avisez votre assureur.</li></ol>
-   <ol class="steps en"><li>Shut off your unit's water valve if you can.</li><li>Call the caretaker at 514-952-1796 (24/7 emergency).</li><li>Warn your downstairs neighbours.</li><li>Email the Syndicate with photos, then notify your insurer.</li></ol>
+   <ol class="steps fr"><li>Fermez la valve d'eau de votre unité si vous le pouvez.</li><li>Appelez le gardien au 514-952-1796 (urgence 24 h / 7 j).</li><li>Alerte de votre détecteur AKWA ou valve fermée : appelez le support AKWA au <a href="tel:+18333202592">1-833-320-2592</a>, ou écrivez à <a href="mailto:support@akwatek.com">support@akwatek.com</a>. Votre portail : <a href="https://apps2.akwatek.com" target="_blank" rel="noopener">apps2.akwatek.com</a>.</li><li>Prévenez vos voisins du dessous.</li><li>Écrivez au syndicat avec des photos, puis avisez votre assureur.</li></ol>
+   <ol class="steps en"><li>Shut off your unit's water valve if you can.</li><li>Call the caretaker at 514-952-1796 (24/7 emergency).</li><li>AKWA detector alert or valve closed: call AKWA support at <a href="tel:+18333202592">1-833-320-2592</a>, or email <a href="mailto:support@akwatek.com">support@akwatek.com</a>. Your portal: <a href="https://apps2.akwatek.com" target="_blank" rel="noopener">apps2.akwatek.com</a>.</li><li>Warn your downstairs neighbours.</li><li>Email the Syndicate with photos, then notify your insurer.</li></ol>
   </div>
   <div class="card"><h3><span class="fr">Vous louez votre unité</span><span class="en">You rent out your unit</span></h3>
    <ol class="steps fr"><li>Remettez les règlements à votre locataire.</li><li>Avisez le syndicat dans les 15 jours : nom du locataire, durée du bail et date de remise des règlements (Code civil, art. 1065).</li><li>Le locataire doit avoir une assurance responsabilité de 2 000 000 $. Le copropriétaire reste responsable envers le syndicat.</li></ol>
@@ -219,6 +258,20 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
    <ol class="steps fr"><li><a href="mailto:lambiancerivesud@gmail.com?subject=Signalement%20-%20immeuble%20et%20unit%C3%A9">Écrivez au syndicat</a>. En cas de fuite, <a href="#incident">suivez la procédure dégât d’eau</a>.</li><li>Indiquez l'immeuble (1470 ou 1500), l'endroit exact, la date et joignez une photo.</li><li>N’incluez pas de renseignements personnels sur d’autres résidents.</li></ol>
    <ol class="steps en"><li><a href="mailto:lambiancerivesud@gmail.com?subject=Report%20-%20building%20and%20unit">Email the Syndicate</a>. For a leak, <a href="#incident">follow the water leak procedure</a>.</li><li>Give the building (1470 or 1500), the exact spot and the date, and attach a photo.</li><li>Do not include other residents’ personal information.</li></ol>
   </div>
+ </div>
+</div></section>
+
+<section class="band soft" id="services"><div class="wrap">
+ <p class="eyebrow"><span class="fr">Un service en plus</span><span class="en">An extra service</span></p>
+ <h2><span class="fr">Besoin d'un professionnel ?</span><span class="en">Need a professional?</span></h2>
+ <p class="workintro"><span class="fr">Pour des travaux ou un service dans votre unité, écrivez-nous. Nous vous mettons en relation avec Arturo ou avec un entrepreneur, et nous cherchons pour vous au besoin. Les travaux restent à vos frais, entre vous et le professionnel.</span><span class="en">For work or a service in your unit, email us. We connect you with Arturo or with a contractor, and search for one if needed. The work remains at your expense, between you and the professional.</span></p>
+ <div class="svc">
+  <a class="sv" href="tel:+18333202592"><span class="q">?</span><b><span class="fr">Détecteurs de fuite AKWA</span><span class="en">AKWA leak detectors</span></b><span class="d"><span class="fr">Support technique : 1-833-320-2592 · support@akwatek.com · apps2.akwatek.com</span><span class="en">Technical support: 1-833-320-2592 · support@akwatek.com · apps2.akwatek.com</span></span></a>
+  <a class="sv" href="mailto:lambiancerivesud@gmail.com?subject=Besoin%20d%27un%20plombier"><span class="q">?</span><b><span class="fr">Un plombier</span><span class="en">A plumber</span></b><span class="d"><span class="fr">Fuite, clapet antiretour, chauffe-eau. Licence RBQ obligatoire.</span><span class="en">Leak, backwater valve, water heater. RBQ licence required.</span></span></a>
+  <a class="sv" href="mailto:lambiancerivesud@gmail.com?subject=Besoin%20d%27un%20%C3%A9lectricien"><span class="q">?</span><b><span class="fr">Un électricien</span><span class="en">An electrician</span></b><span class="d"><span class="fr">Prise, panneau, borne de recharge, luminaire.</span><span class="en">Outlet, panel, EV charger, light fixture.</span></span></a>
+  <a class="sv" href="mailto:lambiancerivesud@gmail.com?subject=Besoin%20d%27un%20entrepreneur"><span class="q">?</span><b><span class="fr">Un entrepreneur général</span><span class="en">A general contractor</span></b><span class="d"><span class="fr">Rénovation, gypse, plancher, peinture. Avisez le conseil avant les travaux.</span><span class="en">Renovation, drywall, flooring, painting. Notify the Board before work.</span></span></a>
+  <a class="sv" href="mailto:lambiancerivesud@gmail.com?subject=Besoin%20d%27un%20m%C3%A9nage"><span class="q">?</span><b><span class="fr">Ménage et lavage de vitres</span><span class="en">Cleaning and window washing</span></b><span class="d"><span class="fr">Grand ménage, vitres, avant une inspection ou un déménagement.</span><span class="en">Deep cleaning, windows, before an inspection or a move.</span></span></a>
+  <a class="sv" href="mailto:lambiancerivesud@gmail.com?subject=Demande%20pour%20Arturo"><span class="q">?</span><b><span class="fr">Arturo, gardien</span><span class="en">Arturo, caretaker</span></b><span class="d"><span class="fr">Petits travaux et services à vos frais, sur entente.</span><span class="en">Small jobs and services at your expense, by agreement.</span></span></a>
  </div>
 </div></section>
 
@@ -295,6 +348,11 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
  </div>
 </div></section>
 
+<section class="band" id="app-install"><div class="wrap inst">
+ <img src="icon-192.png" alt="" width="72" height="72">
+ <div><h3><span class="fr">Gardez la page sur votre téléphone, comme une application</span><span class="en">Keep this page on your phone, like an app</span></h3>
+ <p style="margin:4px 0 0"><span class="fr"><b>iPhone :</b> dans Safari, touchez Partager, puis « Sur l'écran d'accueil ». <b>Android :</b> dans Chrome, touchez ⋮, puis « Ajouter à l'écran d'accueil ». Aucune application à télécharger.</span><span class="en"><b>iPhone:</b> in Safari, tap Share, then "Add to Home Screen". <b>Android:</b> in Chrome, tap ⋮, then "Add to Home screen". Nothing to download.</span></p></div>
+</div></section>
 <footer class="band" style="padding-block:24px"><div class="wrap legal">
  <p><span class="fr">Réalisé par M. Steeve Joseph, président du conseil d'administration, pour le Syndicat des copropriétaires de L'Ambiance Rive-Sud, 1500, rue Palerme, bureau 105, Brossard (Québec) J4W 3M6. Mise à jour : 7 décembre 2026.</span><span class="en">Prepared by Mr. Steeve Joseph, President of the Board of Directors, for the Syndicat des copropriétaires de L'Ambiance Rive-Sud, 1500 Palerme Street, Suite 105, Brossard, Quebec J4W 3M6. Updated: December 7, 2026.</span></p>
  <p><span class="fr">Cette page est fournie à titre informatif aux résidents des 1470 et 1500, rue Palerme. Elle ne constitue pas un avis juridique. En cas de différence, la déclaration de copropriété, ses modifications et les règlements de l'immeuble font foi.</span><span class="en">This page is provided for information to the residents of 1470 and 1500 Palerme Street. It is not legal advice. In case of discrepancy, the declaration of co-ownership, its amendments and the building rules prevail.</span></p>
@@ -350,6 +408,41 @@ document.getElementById('ben').onclick=()=>setLang('en');
 let start='fr';try{const s=localStorage.getItem('lang');if(s==='en'||s==='fr')start=s;else if((navigator.language||'').startsWith('en'))start='en'}catch(e){}
 setLang(start);
 
+}
+
+{
+const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const q=document.getElementById('q'),res=document.getElementById('qres'),clr=document.getElementById('qclear');
+const SYN={'registre':['registre','1070','document'],'fuite':['fuite','degat','akwa'],'demenagement':['demenag','moving'],'urgence':['urgence','911','952'],'souris':['souris','rongeur'],'location':['loue','locataire','1065'],'loi':['art.','code civil']};
+function items(){
+ const out=[];
+ document.querySelectorAll('#app section').forEach(sec=>{
+  const h=sec.querySelector('h2');if(!h)return;const ht=h.innerText.trim();
+  sec.querySelectorAll('h3,li,dd,.opb p,.sv,.oc,figcaption,.card>p,.ok p').forEach(el=>{
+   if(!el.offsetParent)return;const t=el.innerText.replace(/\s+/g,' ').trim();if(t.length<4)return;
+   let txt=t;if(el.tagName==='DD'){const dt=el.previousElementSibling;if(dt)txt=dt.innerText+' — '+t;}
+   out.push({el,sec:ht,t:txt,n:norm(txt)});
+  });
+ });
+ return out;
+}
+function esc2(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+let cache=null;
+function run(){
+ const v=norm(q.value.trim());
+ if(v.length<2){res.hidden=true;res.innerHTML='';return}
+ cache=items();
+ let terms=v.split(/\s+/);let alt=[];terms.forEach(w=>{Object.keys(SYN).forEach(k=>{if(k.startsWith(w)||w.startsWith(k))alt=alt.concat(SYN[k])})});
+ const hits=cache.map(i=>{let sc=0;terms.forEach(w=>{if(i.n.includes(w))sc+=3});alt.forEach(w=>{if(i.n.includes(w))sc+=1});return [sc,i]}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,10);
+ const en=document.getElementById('app').getAttribute('lang-x')==='en';
+ if(!hits.length){res.innerHTML='<li class="none">'+(en?'No result. Email us: lambiancerivesud@gmail.com':'Aucun résultat. Écrivez-nous : lambiancerivesud@gmail.com')+'</li>';res.hidden=false;return}
+ res.innerHTML=hits.map((h,k)=>{let s=esc2(h[1].t.length>190?h[1].t.slice(0,190)+'…':h[1].t);terms.forEach(w=>{if(w.length<2)return;const i=norm(s).indexOf(w);if(i>=0)s=s.slice(0,i)+'<mark>'+s.slice(i,i+w.length)+'</mark>'+s.slice(i+w.length)});return '<li><a href="#" data-k="'+k+'"><small>'+esc2(h[1].sec)+'</small>'+s+'</a></li>'}).join('');
+ res.hidden=false;
+ res.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();const el=hits[+a.dataset.k][1].el;el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')});
+}
+q.addEventListener('input',run);
+clr.onclick=()=>{q.value='';run();q.focus()};
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;run()});
 }
 </script>
 </body>
