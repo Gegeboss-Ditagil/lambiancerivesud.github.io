@@ -137,6 +137,8 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
 .pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}.plst li{margin-bottom:14px}.ex{border:2px solid #a51c24;border-radius:14px;padding:16px 18px;background:#fdf5f5}.ex ul{margin:0;padding-left:20px}.ex li{margin:5px 0;font-size:15px}
 @media(max-width:760px){.pl{grid-template-columns:1fr}}
 .fees{border-color:#102d49;background:#f3f6f8;grid-column:1/-1}
+.demob{background:#102d49;color:#fff}.dm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:28px;align-items:center}.dm video{width:100%;border-radius:16px;border:3px solid #e8c780;background:#000;aspect-ratio:1/2}.dsteps{counter-reset:d;list-style:none;padding:0;margin:0}.dsteps li{counter-increment:d;position:relative;padding-left:42px;margin:0 0 12px;color:#e7eef5}.dsteps li::before{content:counter(d);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:#e8c780;color:#102d49;display:grid;place-items:center;font-weight:800}
+@media(max-width:700px){.dm{grid-template-columns:1fr}.dm video{max-width:300px;margin:0 auto}}
 </style>
 
 <div id="app" lang-x="fr"><a class="skip" href="#contenu"><span class="fr">Aller au contenu</span><span class="en">Skip to content</span></a>
@@ -165,9 +167,19 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
  <div class="sbox"><input id="q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Ex. : déménagement, fuite, registre, balcon, animaux…"><button id="qclear" type="button" aria-label="Effacer">✕</button></div>
  <div class="chips"><button data-q="déménagement">déménagement</button><button data-q="fuite">fuite d'eau</button><button data-q="registre">registre</button><button data-q="balcon">balcon</button><button data-q="animaux">animaux</button><button data-q="1065">loi : location</button></div>
  <ol id="qres" class="qres" hidden></ol>
- <details class="demo"><summary><span class="fr">▶ Voir comment utiliser ce site (vidéo d'une minute)</span><span class="en">▶ See how to use this site (one-minute video)</span></summary>
-  <video src="docs/demo.mp4" poster="assets/ops/demo_poster.jpg" controls playsinline preload="none"></video>
- </details>
+</div></section>
+<section class="band demob" id="demo"><div class="wrap dm">
+ <div>
+  <p class="eyebrow" style="color:#e8c780"><span class="fr">Démo d'une minute</span><span class="en">One-minute demo</span></p>
+  <h2 style="color:#fff"><span class="fr">Comment utiliser ce site</span><span class="en">How to use this site</span></h2>
+  <ol class="dsteps">
+   <li><span class="fr">Tapez un mot dans la recherche : déménagement, fuite, registre…</span><span class="en">Type a word in the search: moving, leak, register…</span></li>
+   <li><span class="fr">Touchez une réponse : la page vous amène à la bonne section.</span><span class="en">Tap an answer: the page takes you to the right section.</span></li>
+   <li><span class="fr">Les numéros d'urgence restent toujours en haut.</span><span class="en">Emergency numbers always stay at the top.</span></li>
+   <li><span class="fr">Ajoutez la page à votre écran d'accueil, comme une application.</span><span class="en">Add the page to your home screen, like an app.</span></li>
+  </ol>
+ </div>
+ <video src="docs/demo.mp4" poster="assets/ops/demo_poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Démonstration du site"></video>
 </div></section>
 
 <section class="band board" aria-labelledby="rapide"><div class="wrap">
@@ -181,6 +193,7 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
  </div>
 </div></section>
 <nav class="band" style="padding-block:18px"><div class="wrap nav">
+ <a href="#demo"><span class="fr">Démo</span><span class="en">Demo</span></a>
  <a href="#travaux"><span class="fr">Opérations</span><span class="en">Operations</span></a>
  <a href="#infolettres"><span class="fr">Infolettres</span><span class="en">Newsletters</span></a>
  <a href="#reglements"><span class="fr">Règlements</span><span class="en">Rules</span></a>
