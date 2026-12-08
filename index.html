@@ -102,22 +102,41 @@ body,.lang button{font-family:system-ui,sans-serif}body{overflow-wrap:anywhere}
 .oemer{display:flex;gap:16px;align-items:center;background:#a51c24;color:#fff;border-radius:14px;padding:16px 20px;margin-top:18px}.ow{width:40px;height:40px;flex:none;display:grid;place-items:center;background:#fff;color:#a51c24;font-weight:900;font-size:24px;clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:8px}.oemer p{margin:0}.ok2{font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin:0}.onum{font-size:clamp(26px,5vw,34px);font-weight:800}.onum a,.oemer a{color:#fff;text-decoration:none}.ok3{font-size:14px;opacity:.95}
 .oreq{border:2px solid #102d49;border-radius:14px;padding:14px 20px;margin-top:12px}.omail{font-size:clamp(18px,3.6vw,24px);font-weight:800;margin:2px 0 4px}.omail a{color:#102d49;text-decoration:none}
 @media(max-width:700px){.orow{grid-template-columns:1fr}.oc{grid-template-columns:72px minmax(0,1fr)}.oc img{width:72px;height:72px}.olink{display:none}}
+.hero{background:#102d49;color:#fff}
+.pano{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(620px,58%)) minmax(0,1fr);height:clamp(230px,24vw,340px)}
+.side{position:relative;background-size:cover;background-repeat:no-repeat}.side.l{background-image:url(assets/pano-1470.jpg);background-position:right 45%}.side.r{background-image:url(assets/pano-1500.jpg);background-position:left 45%}
+.side span{position:absolute;bottom:12px;background:#f3efe6;color:#102d49;font-weight:800;padding:3px 12px;border-radius:4px;border:1px solid #c9b88f;font-size:clamp(13px,1.4vw,18px)}.side.l span{left:14px}.side.r span{right:14px}
+.mid{background:radial-gradient(ellipse at 50% 30%,#1d4e7c,#102d49 70%);border-left:4px solid #e8c780;border-right:4px solid #e8c780;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 18px;box-shadow:inset 0 0 0 2px rgba(232,199,128,.25)}
+.mid .ico{width:clamp(42px,5vw,64px);height:auto;margin-bottom:4px}
+.mid .m1{margin:0;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:clamp(11px,1.25vw,15px);color:#fff}
+.mid h1{margin:2px 0 4px;font-size:clamp(24px,3.6vw,46px);line-height:1.05;letter-spacing:-.02em;color:#e8c780}
+.mid .m2{margin:0;font-size:clamp(11px,1.15vw,15px);color:#e7eef5;border-bottom:1px solid #e8c780;padding-bottom:6px}
+.mid .m3{margin:6px 0 0;font-size:clamp(11px,1.15vw,14px);letter-spacing:.08em;text-transform:uppercase;color:#e8c780;font-weight:700}
+.herobar{background:#102d49;border-top:1px solid #23466a;padding:12px max(5vw,16px)}.hb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.herobar .hero-link{margin:0}
+@media(max-width:600px){.mid h1{font-size:22px;white-space:nowrap}.pano{grid-template-columns:minmax(0,.55fr) minmax(0,2fr) minmax(0,.55fr);height:230px}.mid{border-width:3px;padding:8px}.side span{bottom:8px;padding:2px 6px}.side.l span{left:4px}.side.r span{right:4px}}
 </style>
 
 <div id="app" lang-x="fr"><a class="skip" href="#contenu"><span class="fr">Aller au contenu</span><span class="en">Skip to content</span></a>
 
 <div class="urgent"><div class="wrap"><div><strong><span class="fr">Danger immédiat, incendie ou urgence médicale</span><span class="en">Immediate danger, fire or medical emergency</span></strong></div><a href="tel:911"><span class="fr">Appeler le 911</span><span class="en">Call 911</span></a></div></div>
 <div class="urgent urgent2"><div class="wrap"><div><strong><span class="fr">Dégât d'eau, panne, porte, ascenseur (24 h / 7 j)</span><span class="en">Water leak, outage, door, elevator (24/7)</span></strong></div><a href="tel:+15149521796">514-952-1796</a></div></div>
-<header class="band masthead" id="contenu"><div class="wrap top">
- <div>
-  <p class="eyebrow"><span class="fr">Syndicat des copropriétaires</span><span class="en">Syndicate of co-owners</span></p>
-  <h1>L’Ambiance<br>Rive-Sud</h1>
-  <p class="sub"><span class="fr">Espace résidents des 1470 et 1500, rue Palerme, Brossard</span><span class="en">Resident information for 1470 and 1500 Palerme Street, Brossard</span></p>
-  <div class="lang" role="group" aria-label="Langue / Language"><button id="bfr" aria-pressed="true">Français</button><button id="ben" aria-pressed="false">English</button></div>
- <a class="hero-link" href="#travaux"><span class="fr">Voir les travaux</span><span class="en">See building updates</span> <span aria-hidden="true">↓</span></a>
+<header class="hero" id="contenu">
+ <div class="pano">
+  <div class="side l" role="img" aria-label="1470, rue Palerme"><span>1470</span></div>
+  <div class="mid">
+   <svg class="ico" viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="#e8c780" stroke-width="2.4"><rect x="6" y="16" width="12" height="22"/><rect x="22" y="4" width="16" height="34"/><rect x="42" y="12" width="14" height="26"/><path d="M2 38h60"/><path d="M26 10h8M26 16h8M26 22h8M26 28h8M10 22h4M10 28h4M46 18h6M46 24h6M46 30h6"/></g></svg>
+   <p class="m1"><span class="fr">Syndicat des copropriétaires</span><span class="en">Syndicate of co-owners</span></p>
+   <h1>L’Ambiance Rive-Sud</h1>
+   <p class="m2">1470 et 1500, rue Palerme, Brossard (Québec) J4W 3M6</p>
+   <p class="m3"><span class="fr">Espace résidents</span><span class="en">Resident information</span></p>
+  </div>
+  <div class="side r" role="img" aria-label="1500, rue Palerme"><span>1500</span></div>
  </div>
- <div class="facades" aria-label="1470 et 1500, rue Palerme"><figure><img src="assets/facade-1470.jpg" width="173" height="189" alt="1470, rue Palerme"><figcaption>1470</figcaption></figure><figure><img src="assets/facade-1500.jpg" width="155" height="189" alt="1500, rue Palerme"><figcaption>1500</figcaption></figure></div>
-</div></header>
+ <div class="herobar"><div class="wrap hb">
+  <div class="lang" role="group" aria-label="Langue / Language"><button id="bfr" aria-pressed="true">Français</button><button id="ben" aria-pressed="false">English</button></div>
+  <a class="hero-link" href="#travaux"><span class="fr">Voir les travaux</span><span class="en">See building updates</span> <span aria-hidden="true">↓</span></a>
+ </div></div>
+</header>
 <section class="band board" aria-labelledby="rapide"><div class="wrap">
  <p class="eyebrow"><span class="fr">Les démarches les plus courantes</span><span class="en">Most common requests</span></p>
  <h2 id="rapide"><span class="fr">Qu’est-ce qu’on peut faire pour vous ?</span><span class="en">How can we help?</span></h2>
